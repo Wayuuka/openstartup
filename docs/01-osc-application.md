@@ -4,7 +4,7 @@ Open Collective es la plataforma contable. Open Source Collective (OSC) actúa c
 
 ## Checklist obligatorio
 
-- [ ] Organización GitHub pública `github.com/wayuuka` — pendiente de creación.
+- [x] Organización GitHub pública `github.com/Wayuuka`.
 - [x] Repositorio público con licencia OSI — licencia Apache-2.0 preparada.
 - [x] README y actividad pública recientes — el repositorio incluye README y roadmap.
 - [ ] Al menos dos administradores — pendiente de confirmar el segundo administrador.

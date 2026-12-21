@@ -4,6 +4,9 @@ Repositorio de seguimiento para formalizar **WayuuKA**, una iniciativa abierta y
 
 ## Estado actual
 
+- **Repositorio público:** https://github.com/Wayuuka/openstartup
+- **Organización:** https://github.com/Wayuuka
+- **Segundo administrador:** pendiente de confirmar.
 - Motor técnico: `facebook/nllb-200-distilled-600M` con LoRA y GRPO.
 - Objetivo científico: AmericasNLP 2027.
 - Objetivo organizacional: crear una organización comunitaria elegible para Open Source Collective, créditos de cómputo y subvenciones.
