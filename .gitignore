@@ -1,0 +1,24 @@
+# Secretos y credenciales
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.json
+hf_config.json
+kaggle.json
+
+# Datos personales, documentos legales y corpus
+private/
+signed-docs/
+fpic-consent-raw/
+donor-pii/
+*.pdf
+*.xlsx
+*.csv
+*.jsonl
+
+# Sistema y temporales
+.DS_Store
+**/__pycache__/
+node_modules/
