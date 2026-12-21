@@ -18,6 +18,9 @@ Repositorio de seguimiento para formalizar **WayuuKA**, una iniciativa abierta y
 - [`docs/04-governance-fpic.md`](docs/04-governance-fpic.md): gobernanza y separación código/datos.
 - [`docs/05-legal-roadmap-co.md`](docs/05-legal-roadmap-co.md): ruta legal en Colombia.
 - [`templates/monthly-transparency.md`](templates/monthly-transparency.md): reporte mensual.
+- [`LICENSE`](LICENSE): licencia Apache-2.0 del código.
+- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md): conducta comunitaria.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md): contribución y reglas de seguridad.
 
 ## Regla de seguridad
 

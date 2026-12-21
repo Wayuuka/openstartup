@@ -16,6 +16,8 @@ Open Collective es la plataforma contable. Open Source Collective (OSC) actúa c
 
 **Nombre del proyecto:** WayuuKA
 
+**Licencia del código:** Apache-2.0
+
 **Descripción breve:** WayuuKA es una iniciativa abierta y offline-first de traducción automática neuronal Español ↔ Wayuunaiki para apoyar la conservación lingüística y la Educación Intercultural Bilingüe en La Guajira, Colombia.
 
 **Uso previsto:** cómputo GPU, compensación justa de hablantes y educadores EIB, infraestructura abierta y preparación científica reproducible. Todo el software tendría una licencia OSI; los datos lingüísticos comunitarios permanecerían sujetos a gobernanza FPIC.

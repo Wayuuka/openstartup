@@ -5,6 +5,7 @@
 - Se requieren al menos dos administradores.
 - Gastos superiores a USD 200 requieren aprobación de dos administradores.
 - Cada gasto debe tener monto, bolsa, concepto y comprobante.
+- El repositorio insignia usa la licencia Apache-2.0.
 
 ## Separación código/datos
 
