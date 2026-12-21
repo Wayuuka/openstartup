@@ -4,13 +4,15 @@ Open Collective es la plataforma contable. Open Source Collective (OSC) actúa c
 
 ## Checklist obligatorio
 
-- [ ] Organización GitHub pública `github.com/wayuuka`.
-- [ ] Repositorio público con licencia OSI.
-- [ ] README y actividad pública recientes.
-- [ ] Al menos dos administradores.
-- [ ] Plan de fondos para múltiples contribuyentes.
-- [ ] Expectativa anual realista de al menos USD 600.
-- [ ] Separación explícita entre código abierto y datos comunitarios gobernados por FPIC.
+- [ ] Organización GitHub pública `github.com/wayuuka` — pendiente de creación.
+- [x] Repositorio público con licencia OSI — licencia Apache-2.0 preparada.
+- [x] README y actividad pública recientes — el repositorio incluye README y roadmap.
+- [ ] Al menos dos administradores — pendiente de confirmar el segundo administrador.
+- [x] Plan de fondos para múltiples contribuyentes — GPU, hablantes, educadores y traductores.
+- [x] Expectativa anual realista de al menos USD 600 — objetivo inicial USD 2,000–10,000.
+- [x] Separación explícita entre código abierto y datos comunitarios gobernados por FPIC.
+
+**Estado:** expediente preparado; envío externo pendiente.
 
 ## Borrador
 
