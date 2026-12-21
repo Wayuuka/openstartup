@@ -7,7 +7,7 @@
 - Cada gasto debe tener monto, bolsa, concepto y comprobante.
 - El repositorio insignia usa la licencia Apache-2.0.
 - Administración actual confirmada: `fredygallego8`.
-- Segundo administrador: pendiente de confirmar y aceptar la invitación.
+- Segundo administrador: invitación enviada; pendiente de aceptación y asignación como Owner.
 
 ## Separación código/datos
 
